@@ -6,6 +6,6 @@ permalink: /resume/
 
 # Resume
 
-My resume is on its way. For now, this link opens a placeholder.
+Not ready yet. The PDF is a placeholder for now.
 
 [Open resume (PDF)]({{ '/assets/resume.pdf' | relative_url }})

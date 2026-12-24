@@ -3,25 +3,22 @@ layout: default
 title: About
 ---
 
-# Hello World!
+# Hi, I'm Hamid
 
-I'm Hamid, a Data & Infrastructure Specialist based in Ontario, Canada. I work on the systems that store and move data, and on turning that data into something people can use.
+I work on data and infrastructure in Ontario, Canada. Most of that is pipelines, SQL, reporting, and looking after Azure and Microsoft 365.
 
-## What I do
+On the infrastructure side, that means Entra ID, Intune, backups, and automating what I'd otherwise do by hand. On the data side, it's getting data out of one system, cleaning it up, and modelling it so the reports make sense.
 
-- **Data engineering:** building pipelines that collect, clean and load data
-- **Data modelling and reporting:** designing warehouses, semantic models and dashboards
-- **Cloud infrastructure:** setting up, automating and monitoring cloud services
-- **Security and access:** managing identity, permissions and backups
+I also build websites, mobile apps and APIs. I know the basics of machine learning, but it isn't my main work.
 
-## Tech stack
+## Things I use
 
 <dl>
   <dt>Languages</dt><dd>SQL, Python, Bash, PowerShell</dd>
   <dt>Data</dt><dd>PostgreSQL, SQL Server, dbt, Airflow</dd>
   <dt>Reporting</dt><dd>Power BI, DAX, Power Query</dd>
-  <dt>Cloud</dt><dd>Azure, Microsoft Entra ID</dd>
-  <dt>Infrastructure</dt><dd>Linux, Docker, Terraform, Git, GitHub Actions</dd>
+  <dt>Microsoft</dt><dd>Azure, Entra ID, Intune, Microsoft 365</dd>
+  <dt>DevOps</dt><dd>Linux, Docker, Terraform, Git, GitHub Actions</dd>
 </dl>
 
 You can also find me on [GitHub](https://github.com/hamid042).

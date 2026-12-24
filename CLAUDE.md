@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Personal website: a plugin-free Jekyll site with hand-written layouts and CSS (no theme, no JavaScript). The remote is the `hamid042.github.io` GitHub Pages user-site repo, served from the domain root (`baseurl: ""`). There is no GitHub Actions workflow, so treat a push to `main` as a public deploy.
+Personal website: a plugin-free Jekyll site with hand-written layouts and CSS (no Jekyll theme; the only JavaScript is the inline light/dark toggle in `_layouts/default.html`). The remote is the `hamid042.github.io` GitHub Pages user-site repo, served from the domain root (`baseurl: ""`). There is no GitHub Actions workflow, so treat a push to `main` as a public deploy.
 
 ## Commands
 
@@ -24,5 +24,5 @@ GitHub Pages' built-in build uses its own pinned Jekyll version and plugin allow
 - Posts go in `_posts/YYYY-MM-DD-slug.md` with `layout: post`. `_config.yml` sets their URLs to `/writing/:title/`; the Writing nav link depends on that `/writing/` prefix to highlight on posts. `writing.html` lists all posts automatically.
 - Page `description` front matter overrides the site-wide meta description.
 - Internal links use the `relative_url` filter.
-- `style.css` is a static file, not processed by Jekyll. Colours are custom properties on `:root`, with a `prefers-color-scheme: dark` override; change both sets together. The tech stack in `index.md` is a raw HTML `<dl>` because the CSS lays it out as a grid.
+- `style.css` is a static file, not processed by Jekyll. Colours are custom properties on `:root`, each a `light-dark(light, dark)` pair, plus a light-only fallback block for older browsers; change both blocks together. They follow the system setting unless the toggle sets `data-theme` on `<html>` (saved in `localStorage` as `theme`). The tech stack in `index.md` is a raw HTML `<dl>` because the CSS lays it out as a grid.
 - Files in the repo root are published by default. Add non-site files to `exclude` in `_config.yml`, as is done for this one.
