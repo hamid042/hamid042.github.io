@@ -135,6 +135,7 @@ footer {
 }
 
 @media (max-width: 28rem) {
+  nav { order: 1; width: 100%; margin-left: -0.625rem; } /* own row: three links do not fit beside the name */
   h1 { font-size: 1.875rem; }
   .lead { font-size: 1.125rem; }
   dl { grid-template-columns: 1fr; gap: 0; }

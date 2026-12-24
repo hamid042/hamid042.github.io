@@ -20,7 +20,7 @@ GitHub Pages' built-in build uses its own pinned Jekyll version and plugin allow
 ## Architecture
 
 - `_layouts/default.html` is the shell for every page (head, nav, `<main>`, footer). `_layouts/post.html` nests inside it and renders the post's title and date, so post bodies should not repeat the title as an `h1`. Regular pages do supply their own `h1`.
-- The nav is hardcoded in `default.html`, and each link sets `aria-current` by matching `page.url`. A new top-level page needs an explicit `permalink` in its front matter plus a nav entry there. `resume.md` is left out of the nav, and `assets/resume.pdf` is an unlinked placeholder, until the real resume is ready.
+- The nav is hardcoded in `default.html`, and each link sets `aria-current` by matching `page.url`. A new top-level page needs an explicit `permalink` in its front matter plus a nav entry there. `assets/resume.pdf` is an unlinked placeholder until the real resume is ready.
 - Posts go in `_posts/YYYY-MM-DD-slug.md` with `layout: post`. `_config.yml` sets their URLs to `/writing/:title/`; the Writing nav link depends on that `/writing/` prefix to highlight on posts. `_includes/post-list.html` renders the post list: all posts on `writing.html`, and the latest five on `index.md` once there are at least two.
 - Page `description` front matter overrides the site-wide meta description.
 - Internal links use the `relative_url` filter.
