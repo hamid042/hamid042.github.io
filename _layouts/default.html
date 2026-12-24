@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title | escape }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+    <header>
+      <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav aria-label="Main">
+        <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>About</a>
+        <a href="{{ '/writing/' | relative_url }}"{% if page.url contains "/writing/" %} aria-current="page"{% endif %}>Writing</a>
+        <a href="{{ '/resume/' | relative_url }}"{% if page.url == "/resume/" %} aria-current="page"{% endif %}>Resume</a>
+      </nav>
+    </header>
+    <main id="main">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>
