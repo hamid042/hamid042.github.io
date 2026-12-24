@@ -6,6 +6,12 @@ permalink: /resume/
 
 # Resume
 
-Not ready yet. The PDF is a placeholder for now.
+The full resume isn't ready yet. For now, these are the tools I work with.
 
-[Open resume (PDF)]({{ '/assets/resume.pdf' | relative_url }})
+<dl>
+  <dt>Languages</dt><dd>SQL, Python, Bash, PowerShell</dd>
+  <dt>Data</dt><dd>PostgreSQL, SQL Server, dbt, Airflow</dd>
+  <dt>Reporting</dt><dd>Power BI, DAX, Power Query</dd>
+  <dt>Microsoft</dt><dd>Azure, Entra ID, Intune, Microsoft 365</dd>
+  <dt>DevOps</dt><dd>Linux, Docker, Terraform, Git, GitHub Actions</dd>
+</dl>

@@ -26,7 +26,6 @@
       <nav aria-label="Main">
         <a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/writing/' | relative_url }}"{% if page.url contains "/writing/" %} aria-current="page"{% endif %}>Writing</a>
-        <a href="{{ '/resume/' | relative_url }}"{% if page.url == "/resume/" %} aria-current="page"{% endif %}>Resume</a>
       </nav>
       <button class="theme" type="button" hidden>
         <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -38,6 +37,9 @@
     <main id="main">
       {{ content }}
     </main>
+    <footer>
+      You can find me on <a href="https://github.com/hamid042">GitHub</a>.
+    </footer>
   </div>
   <script>
     (() => {
