@@ -1,21 +1,21 @@
 /* Light-only fallback for browsers without light-dark(); keep in step with the pairs below. */
 :root {
   color-scheme: light;
-  --bg: #fafaf7;
-  --text: #23261d;
-  --muted: #62665a;
-  --line: #dcded3;
-  --accent: #4b5320; /* army green */
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #666666;
+  --line: #dddddd;
+  --accent: #1a1a1a;
 }
 
 @supports (color: light-dark(#000, #fff)) {
   :root {
     color-scheme: light dark; /* follow the system unless data-theme is set */
-    --bg: light-dark(#fafaf7, #15170f);
-    --text: light-dark(#23261d, #e4e6db);
-    --muted: light-dark(#62665a, #a2a694);
-    --line: light-dark(#dcded3, #34382a);
-    --accent: light-dark(#4b5320, #b0bb7c); /* lightened in dark mode to stay readable */
+    --bg: light-dark(#ffffff, #161616);
+    --text: light-dark(#1a1a1a, #e8e8e8);
+    --muted: light-dark(#666666, #a0a0a0);
+    --line: light-dark(#dddddd, #333333);
+    --accent: light-dark(#1a1a1a, #e8e8e8);
   }
   :root[data-theme="light"] { color-scheme: light; }
   :root[data-theme="dark"] { color-scheme: dark; }
