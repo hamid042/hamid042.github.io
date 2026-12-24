@@ -1,0 +1,35 @@
+:root {
+  --bg: #f6f8f7;
+  --text: #17211e;
+  --muted: #53615c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121917;
+    --text: #e6ecea;
+    --muted: #a0aea9;
+  }
+}
+
+body {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 9vw, 6rem) 1.5rem;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+p {
+  margin: 1.25rem 0 0;
+  color: var(--muted);
+  font-size: 1.25rem;
+}
