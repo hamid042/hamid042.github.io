@@ -4,3 +4,5 @@ url: https://hamid042.github.io
 baseurl: ""
 timezone: America/Toronto
 permalink: /writing/:title/
+exclude:
+  - CLAUDE.md

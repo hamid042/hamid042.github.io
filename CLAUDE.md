@@ -1,0 +1,28 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Overview
+
+Personal website: a plugin-free Jekyll site with hand-written layouts and CSS (no theme, no JavaScript). The remote is the `hamid042.github.io` GitHub Pages user-site repo, served from the domain root (`baseurl: ""`). There is no GitHub Actions workflow, so treat a push to `main` as a public deploy.
+
+## Commands
+
+There is no Gemfile, linter or test suite. With Jekyll installed:
+
+```bash
+jekyll serve   # local preview at http://localhost:4000
+jekyll build   # output to _site/ (gitignored)
+```
+
+GitHub Pages' built-in build uses its own pinned Jekyll version and plugin allowlist, so avoid features that need a newer Jekyll or custom plugins.
+
+## Architecture
+
+- `_layouts/default.html` is the shell for every page (head, nav, `<main>`). `_layouts/post.html` nests inside it and renders the post's title and date, so post bodies should not repeat the title as an `h1`. Regular pages do supply their own `h1`.
+- The nav is hardcoded in `default.html`, and each link sets `aria-current` by matching `page.url`. A new top-level page needs an explicit `permalink` in its front matter plus a nav entry there.
+- Posts go in `_posts/YYYY-MM-DD-slug.md` with `layout: post`. `_config.yml` sets their URLs to `/writing/:title/`; the Writing nav link depends on that `/writing/` prefix to highlight on posts. `writing.html` lists all posts automatically.
+- Page `description` front matter overrides the site-wide meta description.
+- Internal links use the `relative_url` filter.
+- `style.css` is a static file, not processed by Jekyll. Colours are custom properties on `:root`, with a `prefers-color-scheme: dark` override; change both sets together. The tech stack in `index.md` is a raw HTML `<dl>` because the CSS lays it out as a grid.
+- Files in the repo root are published by default. Add non-site files to `exclude` in `_config.yml`, as is done for this one.
